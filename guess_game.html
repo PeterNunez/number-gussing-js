@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI',Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .game-content {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 30px;
+            border: 1px solid #ccc;
+            border-radius: 80px;
+            background-color: #090a0d;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            font-family: 'Press Start 2P', cursive;
+            color: #4e35e1;
+            font-size: 28px;
+            text-shadow: 2px 1px #f0eff4;
+            text-align: center;
+            letter-spacing: 2px;
+            padding-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.5;
+            color: yellow;
+        }
+
+        button {
+            padding: 15px 40px;
+            font-size: 1.2em;
+            background-color: #11a416;
+            color: rgb(245, 243, 243);
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            width: 45%;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background-color: #00b327;
+            transform: scale(1.05);
+        }
+
+        button:active {
+            background-color: #00b327;
+            transform: scale(0.95);
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <div class ="game-content">
+        <h1>Number Guessing Game</h1>
+
+        <p> You will need to click the button to start the game.  </p>
+        <p> Once you start the game you will need to guess a number that is between <strong> 1 and 10</strong>.</p>
+
+        <button onclick="startGame()">Start Game</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
